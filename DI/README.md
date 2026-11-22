@@ -14,9 +14,9 @@ Durante el curso construyes **tu propia aplicación de escritorio de gestión** 
 
 | Hito | Qué | Se trabaja en clase | Fecha tope (23:59) | Peso |
 | --- | --- | --- | --- | --- |
-| **0** | Tu aplicación en papel: ficha y bocetos · [instrucciones](Hito0/) · [ejemplos](Hito0/ejemplos/) | jue 19/11 | dom 22/11 | 10 % |
-| **1** | Ventanas, inicio de sesión y menú | hasta vie 27/11 | dom 29/11 | 25 % |
-| **2** | Formulario y tabla | hasta vie 4/12 | mié 9/12 | 30 % |
+| **0** | Tu aplicación en papel: ficha y bocetos · [instrucciones](Hito0/) · [ejemplos](Hito0/ejemplos/) | jue 19/11 | lun 23/11 (ampliado por la huelga) | 10 % |
+| **1** | Ventanas e inicio de sesión · [retos](Hito1/) | hasta vie 27/11 | dom 29/11 | 25 % |
+| **2** | Menú, formulario y tabla | hasta vie 4/12 | mié 9/12 | 30 % |
 | **3** | Componente propio y guardar datos | hasta jue 17/12 | jue 17/12 | 35 % |
 
 Defensas: **viernes 18/12** (5 minutos cada uno).
@@ -55,3 +55,5 @@ Los hitos están pensados para terminarlos en clase. Si no te da tiempo, lo term
 | [📝 Hoja de repositorios de DI](https://docs.google.com/spreadsheets/d/18zV8JIvzLcTHVi6TbB34dGtFSXZj7OixL6HQEfvPIKE/edit) | Pon aquí tu usuario de GitHub, el enlace a tu repositorio y tu temática |
 | [Hito 0](Hito0/) | Plantilla `FICHA.md`, ejemplo y plantilla de bocetos (opcional) |
 | [Ejemplos del Hito 0](Hito0/ejemplos/) | Tres ejemplos completos (ficha + bocetos): gimnasio, biblioteca y taller |
+| [Reto 1 · Hito 1: la bienvenida](Hito1/Reto1_Hito1_Bienvenida.pdf) | Primera ventana con el diseñador de NetBeans (lun 23/11) |
+| [Reto 2 · Hito 1: el inicio de sesión](Hito1/Reto2_Hito1_InicioSesion.pdf) | Layouts, inicio de sesión y ventana principal (jue 26/11) |
