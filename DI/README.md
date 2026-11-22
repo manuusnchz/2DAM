@@ -55,5 +55,5 @@ Los hitos están pensados para terminarlos en clase. Si no te da tiempo, lo term
 | [📝 Hoja de repositorios de DI](https://docs.google.com/spreadsheets/d/18zV8JIvzLcTHVi6TbB34dGtFSXZj7OixL6HQEfvPIKE/edit) | Pon aquí tu usuario de GitHub, el enlace a tu repositorio y tu temática |
 | [Hito 0](Hito0/) | Plantilla `FICHA.md`, ejemplo y plantilla de bocetos (opcional) |
 | [Ejemplos del Hito 0](Hito0/ejemplos/) | Tres ejemplos completos (ficha + bocetos): gimnasio, biblioteca y taller |
-| [Reto 1 · Hito 1: la bienvenida](Hito1/Reto1_Hito1_Bienvenida.pdf) | Primera ventana con el diseñador de NetBeans (lun 23/11) |
-| [Reto 2 · Hito 1: el inicio de sesión](Hito1/Reto2_Hito1_InicioSesion.pdf) | Layouts, inicio de sesión y ventana principal (jue 26/11) |
+| [Reto 1 · Hito 1: tu inicio de sesión](Hito1/Reto1_Hito1_InicioSesion.pdf) | Tu boceto 1 con el diseñador de NetBeans: comprobar usuario y contraseña y abrir la ventana principal (lun 23/11) |
+| [Reto 2 · Hito 1: layouts en tu aplicación](Hito1/Reto2_Hito1_Layouts.pdf) | Tu inicio de sesión con BorderLayout, GridLayout y FlowLayout, y tu ventana principal (jue 26/11) |
