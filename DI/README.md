@@ -52,6 +52,7 @@ Los hitos están pensados para terminarlos en clase. Si no te da tiempo, lo term
 | --- | --- |
 | [Enunciado del proyecto](Proyecto_DI_Enunciado.pdf) | Normas, requisitos de cada hito y evaluación |
 | [Diapositivas de la sesión 1 (jue 19/11)](T1_Introduccion_diseno_interfaces/Sesion01_Diapositivas.pdf) | Presentación, T1, «¿Qué falla en esta pantalla?», Hito 0 y puesta en marcha (IDE, proyecto Maven y repositorio) |
+| [Diapositivas de la sesión 2 (lun 23/11)](T2_Lenguaje_programacion_interfaces/Sesion02_Diapositivas.pdf) | Arreglar tu repositorio, el diseñador de NetBeans (Matisse), eventos, leer campos, `JOptionPane`, pasar de una ventana a otra y el reto 1 |
 | [📝 Hoja de repositorios de DI](https://docs.google.com/spreadsheets/d/18zV8JIvzLcTHVi6TbB34dGtFSXZj7OixL6HQEfvPIKE/edit) | Pon aquí tu usuario de GitHub, el enlace a tu repositorio y tu temática |
 | [Hito 0](Hito0/) | Plantilla `FICHA.md`, ejemplo y plantilla de bocetos (opcional) |
 | [Ejemplos del Hito 0](Hito0/ejemplos/) | Tres ejemplos completos (ficha + bocetos): gimnasio, biblioteca y taller |
