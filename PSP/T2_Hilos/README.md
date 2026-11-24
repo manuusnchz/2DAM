@@ -19,5 +19,7 @@ Cada ejemplo está en su propia carpeta (el número es la diapositiva del tema).
 | [`diap34_recursos_compartidos`](Ejemplos_de_clase/diap34_recursos_compartidos/) | Dos hilos suman 3 y restan 4 a la misma variable |
 | [`diap34_recursos_compartidos_millon`](Ejemplos_de_clase/diap34_recursos_compartidos_millon/) | Lo mismo con 1.000.000: **condición de carrera**, sale un número distinto cada vez |
 | [`diap35_recursos_compartidos_mensajes`](Ejemplos_de_clase/diap35_recursos_compartidos_mensajes/) | Cada hilo escribe lo que hace: se ve cómo se pierden actualizaciones |
+| [`diap53_semaforos`](Ejemplos_de_clase/diap53_semaforos/) | Suma 3 y resta 4 con un semáforo: primero todas las sumas y luego todas las restas, y el final siempre es 4 |
+| [`diap53_semaforos_millon`](Ejemplos_de_clase/diap53_semaforos_millon/) | El experimento del millón con un semáforo (`acquire()` y `release()`): **siempre sale 0** |
 
 [⬅ Volver al inicio](../README.md)
