@@ -1,5 +1,11 @@
 # Tema 2 · Hilos
 
+## Teoría
+
+| Material | Qué es |
+| --- | --- |
+| [Teoría (diapositivas)](Teoria/PSP_Tema2_Hilos.pdf) | Conceptos, gestión y planificación de hilos (`Runnable`, `Thread`, `join`, `sleep`, prioridades), sincronización, sección crítica, semáforos y monitores, con ejercicios resueltos |
+
 ## Ejercicios
 
 | Hoja | Contenido |
