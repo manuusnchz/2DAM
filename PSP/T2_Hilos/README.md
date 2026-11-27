@@ -12,6 +12,12 @@
 | --- | --- |
 | [Ejercicios de hilos 1–3](Ejercicios/PSP_T2_Ejercicios_hilos_1-3.pdf) | Fibonacci, letras y sumatorias, cada uno con `Runnable` y con `Thread` |
 
+## Prácticas
+
+| Práctica | Contenido |
+| --- | --- |
+| [Práctica 1 · Restaurante de comida rápida](Practicas/PSP_Practica_1_Restaurante_Semaforos.pdf) | Simulación con semáforos de un restaurante con pizzero, bocatero y clientes (temas 1 y 2) |
+
 ## Ejemplos de clase
 
 Cada ejemplo está en su propia carpeta (el número es la diapositiva del tema). Para ejecutarlo, entrad en la carpeta y usad `java Fichero.java`.

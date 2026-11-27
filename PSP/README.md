@@ -15,7 +15,7 @@ Aquí encontraréis el material de clase de PSP: los temas, las hojas de ejercic
 | Tema | Contenido | Material |
 | --- | --- | --- |
 | **1 · Programación concurrente** | Procesos, estados, planificación, árbol de procesos, `ProcessBuilder` y `Process` | [Carpeta](T1_Programacion_concurrente/) |
-| **2 · Hilos** | Hilos (`Runnable` y `Thread`), `join`, `sleep`, prioridades, sincronización, semáforos y monitores | [Carpeta](T2_Hilos/) |
+| **2 · Hilos** | Hilos (`Runnable` y `Thread`), `join`, `sleep`, prioridades, sincronización, semáforos y monitores | [Carpeta](T2_Hilos/) · [Práctica 1](T2_Hilos/Practicas/PSP_Practica_1_Restaurante_Semaforos.pdf) |
 | 3 · Comunicaciones en red | Sockets TCP y UDP | *Próximamente* |
 | 4 · Servicios en red | Protocolos de aplicación, servidores multihilo | *Próximamente* |
 | 5 · Programación segura | Hashes, cifrado y firma digital | *Próximamente* |
