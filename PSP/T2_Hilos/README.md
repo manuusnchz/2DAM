@@ -11,6 +11,7 @@
 | Hoja | Contenido |
 | --- | --- |
 | [Ejercicios de hilos 1–3](Ejercicios/PSP_T2_Ejercicios_hilos_1-3.pdf) | Fibonacci, letras y sumatorias, cada uno con `Runnable` y con `Thread` |
+| [Ejercicio 4 · Plantilla para completar](Ejercicios/Ejercicio4_semaforos/EjercicioSemaforos.java) | Contar vocales con 5 hilos y un semáforo: rellenad los huecos marcados con `COMPLETAR`. Para ejecutarlo: `java EjercicioSemaforos.java` |
 
 ## Prácticas
 
