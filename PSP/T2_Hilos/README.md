@@ -33,5 +33,11 @@ Cada ejemplo está en su propia carpeta (el número es la diapositiva del tema).
 | [`diap35_recursos_compartidos_mensajes`](Ejemplos_de_clase/diap35_recursos_compartidos_mensajes/) | Cada hilo escribe lo que hace: se ve cómo se pierden actualizaciones |
 | [`diap53_semaforos`](Ejemplos_de_clase/diap53_semaforos/) | Suma 3 y resta 4 con un semáforo: primero todas las sumas y luego todas las restas, y el final siempre es 4 |
 | [`diap53_semaforos_millon`](Ejemplos_de_clase/diap53_semaforos_millon/) | El experimento del millón con un semáforo (`acquire()` y `release()`): **siempre sale 0** |
+| [`diap55_vocales_sin_semaforo`](Ejemplos_de_clase/diap55_vocales_sin_semaforo/) | Ejercicio 4 **sin semáforo** y con la frase repetida 100.000 veces: salen muchas menos de 2.200.000 vocales, distinto cada vez |
+| [`diap55_vocales_con_semaforo`](Ejemplos_de_clase/diap55_vocales_con_semaforo/) | Lo mismo con un semáforo: **siempre 2.200.000** |
+| [`diap58_monitores`](Ejemplos_de_clase/diap58_monitores/) | Métodos `static synchronized` para sumar y restar: siempre sale 6 |
+| [`diap60_contador_sincronizado`](Ejemplos_de_clase/diap60_contador_sincronizado/) | El experimento del millón con una clase `Contador` de métodos `synchronized`: **siempre sale 0** |
+| [`diap65_operaciones_sin_sincronizar`](Ejemplos_de_clase/diap65_operaciones_sin_sincronizar/) | 10 hilos suman y restan sin sincronizar: salen líneas cuyas cuentas no cuadran |
+| [`diap65_operaciones_sincronizado`](Ejemplos_de_clase/diap65_operaciones_sincronizado/) | Lo mismo con `synchronized (mutex1)`: todas las líneas cuadran |
 
 [⬅ Volver al inicio](../README.md)
