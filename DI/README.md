@@ -61,3 +61,4 @@ Los hitos están pensados para terminarlos en clase. Si no te da tiempo, lo term
 | [Reto 1 · Hito 1: tu inicio de sesión](Hito1/Reto1_Hito1_InicioSesion.pdf) | Tu boceto 1 con el diseñador de NetBeans: comprobar usuario y contraseña y abrir la ventana principal (lun 23/11) |
 | [Reto 2 · Hito 1: layouts en tu aplicación](Hito1/Reto2_Hito1_Layouts.pdf) | Tu inicio de sesión con BorderLayout, GridLayout y FlowLayout, y tu ventana principal (jue 26/11) |
 | [Reto 3 · Hito 2: menú, salir y clase de datos](Hito2/Reto3_Hito2_Menu.pdf) | Barra de menú con «Acerca de», preguntar antes de salir (botón, menú y X) y la clase con los datos de tu ficha (lun 30/11) |
+| [Reto 4 · Hito 2: el formulario de alta](Hito2/Reto4_Hito2_Formulario.pdf) | Un `JDialog` modal con un componente para cada tipo de dato, abrirlo desde el menú, validar antes de guardar y añadir el objeto a la lista (jue 3/12) |
