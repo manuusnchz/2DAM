@@ -13,6 +13,8 @@
 | [Ejercicios de hilos 1–3](Ejercicios/PSP_T2_Ejercicios_hilos_1-3.pdf) | Fibonacci, letras y sumatorias, cada uno con `Runnable` y con `Thread` |
 | [Ejercicio 4 · Plantilla para completar](Ejercicios/Ejercicio4_semaforos/EjercicioSemaforos.java) | Contar vocales con 5 hilos y un semáforo: rellenad los huecos marcados con `COMPLETAR`. Para ejecutarlo: `java EjercicioSemaforos.java` |
 | [Ejercicio 5 · Plantilla para completar](Ejercicios/Ejercicio5_monitores/VocalesMonitores.java) | El ejercicio 4 con un monitor (`synchronized`) en lugar del semáforo: rellenad los huecos marcados con `COMPLETAR`. Para ejecutarlo: `java VocalesMonitores.java` |
+| [Ejercicio 4 · Solución de Jorge Martín](Ejercicios/Ejercicio4_semaforos/Solucion_Jorge_Martin/EjercicioSemaforos.java) | Una solución del alumnado, tal cual la entregó: semáforo con 1 permiso que protege solo `cantidad++` |
+| [Ejercicio 5 · Solución de Jorge Martín](Ejercicios/Ejercicio5_monitores/Solucion_Jorge_Martin/VocalesMonitores.java) | Una solución del alumnado, tal cual la entregó: método `static synchronized sumarVocal()` |
 
 ## Prácticas
 
