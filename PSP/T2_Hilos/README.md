@@ -19,6 +19,7 @@
 | Práctica | Contenido |
 | --- | --- |
 | [Práctica 1 · Restaurante de comida rápida](Practicas/PSP_Practica_1_Restaurante_Semaforos.pdf) | Simulación con semáforos de un restaurante con pizzero, bocatero y clientes (temas 1 y 2) |
+| [Práctica 1 · Aclaraciones, diseño y criterios](Practicas/P1_Aclaraciones_y_diseno.pdf) | **Leer antes de empezar.** Entrega en vuestro repositorio, carpeta `P1_Restaurante/`, hasta el **domingo 13/12 a las 23:59** (no por ZIP ni campus virtual) |
 
 ## Ejemplos de clase
 
