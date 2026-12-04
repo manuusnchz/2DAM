@@ -16,7 +16,7 @@ Durante el curso construyes **tu propia aplicación de escritorio de gestión** 
 | --- | --- | --- | --- | --- |
 | **0** | Tu aplicación en papel: ficha y bocetos · [instrucciones](Hito0/) · [ejemplos](Hito0/ejemplos/) | jue 19/11 | lun 23/11 (ampliado por la huelga) | 10 % |
 | **1** | Ventanas e inicio de sesión · [retos](Hito1/) | hasta vie 27/11 | dom 29/11 | 25 % |
-| **2** | Menú, formulario y tabla · [retos](Hito2/) | hasta vie 4/12 | mié 9/12 | 30 % |
+| **2** | Menú, formulario y tabla · [retos](Hito2/) | hasta jue 10/12 (1.ª hora) | jue 10/12 | 30 % |
 | **3** | Componente propio y guardar datos | hasta jue 17/12 | jue 17/12 | 35 % |
 
 Defensas: **viernes 18/12** (5 minutos cada uno).
@@ -64,3 +64,4 @@ Los hitos están pensados para terminarlos en clase. Si no te da tiempo, lo term
 | [Reto 2 · Hito 1: layouts en tu aplicación](Hito1/Reto2_Hito1_Layouts.pdf) | Tu inicio de sesión con BorderLayout, GridLayout y FlowLayout, y tu ventana principal (jue 26/11) |
 | [Reto 3 · Hito 2: menú, salir y clase de datos](Hito2/Reto3_Hito2_Menu.pdf) | Barra de menú con «Acerca de», preguntar antes de salir (botón, menú y X) y la clase con los datos de tu ficha (lun 30/11) |
 | [Reto 4 · Hito 2: el formulario de alta](Hito2/Reto4_Hito2_Formulario.pdf) | Un `JDialog` modal con un componente para cada tipo de dato, abrirlo desde el menú, validar antes de guardar y añadir el objeto a la lista (jue 3/12) |
+| [Reto 5 · Hito 2: la tabla](Hito2/Reto5_Hito2_Tabla.pdf) | La tabla en la ventana principal llenándose desde la lista, borrar con confirmación y editar con el mismo formulario; buscar, como extra (vie 4/12) |
