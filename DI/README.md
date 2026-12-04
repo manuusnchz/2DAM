@@ -17,9 +17,9 @@ Durante el curso construyes **tu propia aplicación de escritorio de gestión** 
 | **0** | Tu aplicación en papel: ficha y bocetos · [instrucciones](Hito0/) · [ejemplos](Hito0/ejemplos/) | jue 19/11 | lun 23/11 (ampliado por la huelga) | 10 % |
 | **1** | Ventanas e inicio de sesión · [retos](Hito1/) | hasta vie 27/11 | dom 29/11 | 25 % |
 | **2** | Menú, formulario y tabla · [retos](Hito2/) | hasta jue 10/12 (1.ª hora) | jue 10/12 | 30 % |
-| **3** | Componente propio y guardar datos | hasta jue 17/12 | jue 17/12 | 35 % |
+| **3** | Guardar los datos en CSV, `.jar` ejecutable y README final | jue 10/12 (2.ª hora) y vie 11/12 | dom 13/12 | 35 % |
 
-Defensas: **viernes 18/12** (5 minutos cada uno).
+Hito 3: guardar y cargar en CSV (5 puntos), `.jar` que arranca con doble clic (3) y README final con capturas (2). No hay defensas.
 
 Los hitos están pensados para terminarlos en clase. Si no te da tiempo, lo terminas en casa antes de la fecha tope, sin perder nota.
 
