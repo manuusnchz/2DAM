@@ -25,6 +25,16 @@ Los hitos están pensados para terminarlos en clase. Si no te da tiempo, lo term
 
 ---
 
+## 🗓️ Segundo trimestre
+
+| Tarea | Qué | Se trabaja en clase | Fecha tope (23:59) |
+| --- | --- | --- | --- |
+| **T8 · Manual de usuario** | El manual de usuario de tu aplicación, en `MANUAL.md` con capturas · [instrucciones](Manual_usuario/Tarea_T8_Manual_de_usuario.pdf) · [plantilla](Manual_usuario/MANUAL_plantilla.md) | lun 14/12 | jue 17/12 |
+
+Cuenta para la nota del **segundo trimestre**. Rúbrica: presentación y arranque 1 · inicio de sesión y ventanas con capturas 3 · tareas paso a paso 2 · mensajes y errores 2 · atajos y preguntas frecuentes 1 · formato en GitHub 1.
+
+---
+
 ## 📤 Cómo entregar
 
 1. Un repositorio **público** llamado `DI-Nombre-Apellido` (sin tildes ni espacios), **uno solo para todo el curso**.
@@ -67,3 +77,4 @@ Los hitos están pensados para terminarlos en clase. Si no te da tiempo, lo term
 | [Reto 3 · Hito 2: menú, salir y clase de datos](Hito2/Reto3_Hito2_Menu.pdf) | Barra de menú con «Acerca de», preguntar antes de salir (botón, menú y X) y la clase con los datos de tu ficha (lun 30/11) |
 | [Reto 4 · Hito 2: el formulario de alta](Hito2/Reto4_Hito2_Formulario.pdf) | Un `JDialog` modal con un componente para cada tipo de dato, abrirlo desde el menú, validar antes de guardar y añadir el objeto a la lista (jue 3/12) |
 | [Reto 5 · la tabla (ya no entra en ningún hito)](Hito2/Reto5_Hito2_Tabla.pdf) | Solo para quien quiera ir más allá. La tabla en la ventana principal llenándose desde la lista, borrar con confirmación y editar con el mismo formulario; buscar, como extra (vie 4/12) |
+| [Tarea T8 · Manual de usuario](Manual_usuario/Tarea_T8_Manual_de_usuario.pdf) | Escribe el manual de usuario de tu aplicación en `MANUAL.md` con la [plantilla](Manual_usuario/MANUAL_plantilla.md): capturas, tareas paso a paso, mensajes de error y atajos (lun 14/12) |
